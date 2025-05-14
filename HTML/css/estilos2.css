@@ -1,0 +1,12 @@
+.boton_enviar:link{
+    color: red;
+}
+.boton_enviar:visited{
+    color: green;
+}
+.boton_enviar:hover{
+    color: hotpink
+}
+.boton__enviar:active{
+    color: blue;
+}
